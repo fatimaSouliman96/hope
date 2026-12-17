@@ -3,7 +3,7 @@
 
 A modern, responsive web application developed for **[Association Name]** to showcase community initiatives, projects, and announcements, featuring an integrated email communication system.
 
-![Project Screenshot](./public/screenshot.png)
+**Live Preview:** [https://hope-euge.vercel.app/]
 
 ## ✨ Key Features
 * **Multi-Page Navigation:** Well-structured pages showcasing the association's profile, initiatives, activities, and announcements.
